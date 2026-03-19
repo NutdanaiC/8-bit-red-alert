@@ -1,0 +1,108 @@
+.task-queue {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #333355;
+}
+
+.task-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.task-list::-webkit-scrollbar {
+  width: 4px;
+}
+
+.task-list::-webkit-scrollbar-thumb {
+  background: #333355;
+}
+
+.task-list::-webkit-scrollbar-track {
+  background: #0a0a1a;
+}
+
+.task-empty {
+  color: #444;
+  font-size: 7px;
+  text-align: center;
+  padding: 20px;
+}
+
+.task-card {
+  background: #111122;
+  border: 1px solid #222244;
+  border-left: 3px solid #444;
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.task-card.active {
+  border-color: #333355;
+  animation: pulse 2s infinite;
+}
+
+.task-card.complete {
+  opacity: 0.4;
+}
+
+@keyframes pulse {
+  0%, 100% { background: #111122; }
+  50% { background: #161630; }
+}
+
+.task-card-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.task-type-icon {
+  font-size: 10px;
+}
+
+.task-agent-name {
+  font-size: 7px;
+}
+
+.task-card-label {
+  font-size: 7px;
+  color: #00ff41;
+}
+
+.task-card-label.done {
+  color: #444;
+  text-decoration: line-through;
+}
+
+.task-card-ai {
+  font-size: 6px;
+  color: #666;
+}
+
+.task-card-progress {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.bar.small {
+  height: 4px;
+  flex: 1;
+  background: #0a0a0a;
+  border: 1px solid #222;
+}
+
+.task-pct {
+  font-size: 6px;
+  color: #00ccff;
+  min-width: 24px;
+  text-align: right;
+}

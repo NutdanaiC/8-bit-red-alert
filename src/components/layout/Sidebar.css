@@ -1,0 +1,9 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  background: #0f0f1e;
+  border-left: 2px solid #333355;
+  width: 240px;
+  overflow: hidden;
+}

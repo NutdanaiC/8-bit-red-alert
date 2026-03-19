@@ -1,0 +1,44 @@
+.commandbar {
+  background: #1a1a2e;
+  border-bottom: 1px solid #333355;
+}
+
+.command-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+  padding: 4px;
+}
+
+.command-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 6px 4px;
+  background: #111122;
+  border: 1px solid #333355;
+  color: #00ff41;
+  font-family: 'Press Start 2P', monospace;
+  cursor: pointer;
+  transition: all 0.1s;
+}
+
+.command-btn:hover:not(.disabled) {
+  background: #1a2a1a;
+  border-color: #00ff41;
+}
+
+.command-btn.disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.cmd-icon {
+  font-size: 14px;
+}
+
+.cmd-label {
+  font-size: 5px;
+  letter-spacing: 1px;
+}

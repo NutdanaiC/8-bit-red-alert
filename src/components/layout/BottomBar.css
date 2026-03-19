@@ -1,0 +1,7 @@
+.bottombar {
+  display: flex;
+  border-top: 2px solid #333355;
+  background: #0f0f1e;
+  height: 160px;
+  min-height: 160px;
+}

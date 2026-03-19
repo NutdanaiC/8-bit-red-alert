@@ -1,0 +1,99 @@
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 12px;
+  background: linear-gradient(180deg, #1a1a2e 0%, #0f0f1e 100%);
+  border-bottom: 2px solid #333355;
+  height: 44px;
+  box-sizing: border-box;
+}
+
+.topbar-title {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.topbar-logo {
+  color: #cc3333;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-shadow: 0 0 8px rgba(204, 51, 51, 0.5);
+}
+
+.topbar-subtitle {
+  color: #888;
+  font-size: 6px;
+  letter-spacing: 3px;
+}
+
+.topbar-resources {
+  display: flex;
+  gap: 20px;
+}
+
+.resource {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.resource-icon {
+  font-size: 12px;
+}
+
+.credits .resource-icon {
+  color: #ffd700;
+}
+
+.gems-res .resource-icon {
+  color: #00ccff;
+}
+
+.energy-res .resource-icon {
+  color: #33ff33;
+}
+
+.resource-value {
+  color: #00ff41;
+  font-size: 9px;
+}
+
+.topbar-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ctrl-btn {
+  background: #1a1a2e;
+  border: 1px solid #444466;
+  color: #00ff41;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 10px;
+  padding: 4px 8px;
+  cursor: pointer;
+  transition: all 0.1s;
+}
+
+.ctrl-btn:hover {
+  background: #2a2a4e;
+  border-color: #00ff41;
+}
+
+.ctrl-btn.active {
+  background: #003300;
+  border-color: #00ff41;
+}
+
+.ctrl-btn.muted {
+  color: #666;
+}
+
+.speed-label {
+  color: #ffcc00;
+  font-size: 8px;
+  min-width: 24px;
+  text-align: center;
+}
